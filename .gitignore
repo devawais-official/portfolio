@@ -7,3 +7,5 @@ out
 .DS_Store
 *.log
 .env.local
+.agents/
+**/.venv/

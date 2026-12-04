@@ -7,9 +7,14 @@ export const getHomeData = async (locale: Locale) => {
     const t = await getTranslations({ locale });
     const translate = (key: string, options?: any) => t(key, options);
 
-    // 1. Automatic Dynamic Project Mapping
+    // 1. Automatic Dynamic Project Mapping (curated home order)
+    const homeFeaturedSlugs = ["metawipe", "spectra-care", "zouris"];
+    const homeRawProjects = homeFeaturedSlugs
+        .map((slug) => rawProjects.find((p) => p.slug === slug))
+        .filter((p): p is (typeof rawProjects)[number] => Boolean(p));
+
     const featuredProjects = withTranslatedList(
-        rawProjects.slice(0, 3),
+        homeRawProjects,
         "projects.items",
         translate,
         (scopedT, raw) => ({

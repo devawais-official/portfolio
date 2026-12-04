@@ -349,6 +349,45 @@
                     "Pusherを使用したリアルタイムチャット基盤",
                     "マネタイズの最適化により売上を10%向上"
                 ]
+            },
+            "metawipe": {
+                "title": "MetaWipe: メタデータ削除ツール",
+                "category": "プライバシー & ユーティリティ",
+                "summary": "KotlinとMVIアーキテクチャで開発された、画像・動画・ファイルから隠しメタデータを削除するオフラインAndroidプライバシーアプリ。",
+                "description": "Model-View-Intent（MVI）アーキテクチャを採用しKotlinで設計されたMetaWipe。写真・動画・ドキュメントに埋め込まれたEXIF情報、GPS位置情報、カメラ情報、隠しメタデータを端末内で完全に削除します。",
+                "ctaText": "Google Playで見る",
+                "altText": "MetaWipe — ムハンマド・アワイスが開発したKotlin MVI画像・動画・ファイルメタデータ削除アプリ",
+                "highlights": [
+                    "Kotlinと予測可能なMVI状態管理アーキテクチャで構築",
+                    "画像・動画・ファイルの隠しメタデータを完全に削除",
+                    "完全オフラインの端末内処理による高いプライバシー保護"
+                ]
+            },
+            "ronaldo-cr7-wallpapers": {
+                "title": "Ronaldo CR7 Wallpapers",
+                "category": "パーソナライズ",
+                "summary": "単一コードベースのマルチフレーバー設計によりKotlinで開発された、クリスティアーノ・ロナウド4K/HD壁紙アプリ。",
+                "description": "拡張性の高いAndroidマルチフレーバー構成によりKotlinで開発。壁紙レンダリング、4Kキャッシュ、UIモジュールを単一コードベースから複数の独立したGoogle Playアプリとして共有・展開しています。",
+                "ctaText": "Google Playで見る",
+                "altText": "Ronaldo CR7 Wallpapers — ムハンマド・アワイスが開発したKotlinマルチフレーバー4K壁紙アプリ",
+                "highlights": [
+                    "単一のマルチフレーバーコードベースからKotlinで開発",
+                    "高速な4K/HD壁紙閲覧とワンタップ設定",
+                    "複数のPlayストアアプリを支える共通コアアーキテクチャ"
+                ]
+            },
+            "abstract-art-wallpapers": {
+                "title": "Abstract Art HD 4K Wallpapers",
+                "category": "パーソナライズ",
+                "summary": "共通のマルチフレーバー単一コードベースを用いてKotlinで開発された、厳選HD/4K抽象アート壁紙アプリ。",
+                "description": "Ronaldo CR7 Wallpapersと同じ統合マルチフレーバーコードベースを共有するプロダクトフレーバーとしてKotlinで構築。独自のブランディング、厳選4Kアートコレクション、高速ローカルキャッシュを提供します。",
+                "ctaText": "Google Playで見る",
+                "altText": "Abstract Art HD 4K Wallpapers — ムハンマド・アワイスが開発したKotlinマルチフレーバーAndroidアプリ",
+                "highlights": [
+                    "単一コードベースを共有するマルチフレーバーKotlin構成",
+                    "即時キャッシュ対応の厳選HD＆4K抽象アートコレクション",
+                    "フレーバーごとの独自ブランディングとPlayストアリリース基盤"
+                ]
             }
         }
     },

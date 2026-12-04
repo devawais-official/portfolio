@@ -332,6 +332,45 @@
                     "Infrastructure de chat temps réel avec Pusher",
                     "Optimisation de la monétisation boostant les ventes de 10 %"
                 ]
+            },
+            "metawipe": {
+                "title": "MetaWipe : Suppresseur de Métadonnées",
+                "category": "Confidentialité & Utilitaire",
+                "summary": "Utilitaire Android hors ligne développé en Kotlin avec architecture MVI pour supprimer les métadonnées cachées des fichiers, images et vidéos.",
+                "description": "Développé en Kotlin avec une architecture Model-View-Intent (MVI), MetaWipe permet d'inspecter et de supprimer entièrement les données EXIF, positions GPS et métadonnées cachées des photos, vidéos et documents localement sur l'appareil.",
+                "ctaText": "Voir sur Google Play",
+                "altText": "MetaWipe — application Kotlin MVI pour supprimer les métadonnées des images, vidéos et fichiers par Muhammad Awais",
+                "highlights": [
+                    "Développé en Kotlin avec architecture d'état MVI",
+                    "Supprime les métadonnées cachées des images, vidéos et fichiers",
+                    "Traitement 100 % local pour une confidentialité hors ligne totale"
+                ]
+            },
+            "ronaldo-cr7-wallpapers": {
+                "title": "Ronaldo CR7 Wallpapers",
+                "category": "Personnalisation",
+                "summary": "Application de fonds d'écran 4K et HD Cristiano Ronaldo conçue en Kotlin sur une architecture multi-flavor à base de code unique.",
+                "description": "Développée en Kotlin sur une architecture Android multi-flavor évolutive, Ronaldo CR7 Wallpapers partage son moteur de rendu, son cache 4K et son interface avec d'autres applications Play Store à partir d'une seule base de code.",
+                "ctaText": "Voir sur Google Play",
+                "altText": "Ronaldo CR7 Wallpapers — application Android multi-flavor en Kotlin par Muhammad Awais",
+                "highlights": [
+                    "Développée en Kotlin sur une base de code unique multi-flavor",
+                    "Navigation rapide en 4K/HD et application en un clic",
+                    "Architecture centrale partagée propulsant plusieurs apps Play Store"
+                ]
+            },
+            "abstract-art-wallpapers": {
+                "title": "Abstract Art HD 4K Wallpapers",
+                "category": "Personnalisation",
+                "summary": "Application de fonds d'écran d'art abstrait HD et 4K conçue en Kotlin à partir d'une base de code multi-flavor partagée.",
+                "description": "Abstract Art HD 4K Wallpapers est conçue en Kotlin comme une variante produit partageant la même base de code multi-flavor que Ronaldo CR7 Wallpapers—offrant une identité distincte, des collections 4K et un cache rapide.",
+                "ctaText": "Voir sur Google Play",
+                "altText": "Abstract Art HD 4K Wallpapers — application Android multi-flavor en Kotlin par Muhammad Awais",
+                "highlights": [
+                    "Architecture Kotlin multi-flavor à base de code unique",
+                    "Collections d'art abstrait HD & 4K avec mise en cache instantanée",
+                    "Personnalisation par flavor et pipeline de publication Play Store"
+                ]
             }
         }
     },

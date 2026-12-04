@@ -1,6 +1,75 @@
 [
     {
         "id": 1,
+        "updatedAt": "2026-12-04T22:35:00Z",
+        "slug": "metawipe",
+        "technology": "Android Native",
+        "platform": "android",
+        "isOnPlayStore": true,
+        "isOnAppStore": false,
+        "image": "/projects/metawipe.webp",
+        "themeColor": "#F97316",
+        "url": "https://play.google.com/store/apps/details?id=com.devawais.metawipe",
+        "iosUrl": "#",
+        "tech": [
+            "Android Native",
+            "Kotlin",
+            "MVI Architecture",
+            "Clean Architecture",
+            "EXIF & Metadata Removal",
+            "Media & File Processing",
+            "Coroutines & Flow",
+            "Offline Privacy"
+        ]
+    },
+    {
+        "id": 2,
+        "updatedAt": "2026-12-04T22:35:00Z",
+        "slug": "abstract-art-wallpapers",
+        "technology": "Android Native",
+        "platform": "android",
+        "isOnPlayStore": true,
+        "isOnAppStore": false,
+        "image": "/projects/abstract-art-wallpapers.webp",
+        "themeColor": "#06B6D4",
+        "url": "https://play.google.com/store/apps/details?id=com.devawais.abstracts",
+        "iosUrl": "#",
+        "tech": [
+            "Android Native",
+            "Kotlin",
+            "Multi-Flavor Architecture",
+            "Single Codebase",
+            "4K Image Caching",
+            "Wallpaper Manager",
+            "Google Analytics",
+            "Firebase Crashlytics"
+        ]
+    },
+    {
+        "id": 3,
+        "updatedAt": "2026-12-04T22:35:00Z",
+        "slug": "ronaldo-cr7-wallpapers",
+        "technology": "Android Native",
+        "platform": "android",
+        "isOnPlayStore": true,
+        "isOnAppStore": false,
+        "image": "/projects/ronaldo-cr7-wallpapers.webp",
+        "themeColor": "#EAB308",
+        "url": "https://play.google.com/store/apps/details?id=com.devawais.ronaldo",
+        "iosUrl": "#",
+        "tech": [
+            "Android Native",
+            "Kotlin",
+            "Multi-Flavor Architecture",
+            "Single Codebase",
+            "4K Image Caching",
+            "Wallpaper Manager",
+            "Google Analytics",
+            "Firebase Crashlytics"
+        ]
+    },
+    {
+        "id": 4,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "spectra-care",
         "technology": "Android Native",
@@ -24,7 +93,7 @@
         ]
     },
     {
-        "id": 2,
+        "id": 5,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "zouris",
         "technology": "Flutter",
@@ -46,7 +115,32 @@
         ]
     },
     {
-        "id": 3,
+        "id": 6,
+        "updatedAt": "2026-07-17T11:52:00Z",
+        "slug": "egora",
+        "technology": "Flutter",
+        "platform": "flutter",
+        "isOnPlayStore": false,
+        "isOnAppStore": false,
+        "image": "/projects/egora-logo.webp",
+        "themeColor": "#FF7A00",
+        "url": "#",
+        "iosUrl": "#",
+        "tech": [
+            "Flutter",
+            "QR Code Ordering Engine",
+            "Google Maps",
+            "Order Management",
+            "Payment Integration",
+            "Socket.IO",
+            "Geolocator",
+            "DIO",
+            "Google Analytics",
+            "Firebase Crashlytics"
+        ]
+    },
+    {
+        "id": 7,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "egora-b2b",
         "technology": "Flutter",
@@ -74,32 +168,7 @@
         ]
     },
     {
-        "id": 4,
-        "updatedAt": "2026-07-17T11:52:00Z",
-        "slug": "egora",
-        "technology": "Flutter",
-        "platform": "flutter",
-        "isOnPlayStore": false,
-        "isOnAppStore": false,
-        "image": "/projects/egora-logo.webp",
-        "themeColor": "#FF7A00",
-        "url": "#",
-        "iosUrl": "#",
-        "tech": [
-            "Flutter",
-            "QR Code Ordering Engine",
-            "Google Maps",
-            "Order Management",
-            "Payment Integration",
-            "Socket.IO",
-            "Geolocator",
-            "DIO",
-            "Google Analytics",
-            "Firebase Crashlytics"
-        ]
-    },
-    {
-        "id": 5,
+        "id": 8,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "makernote",
         "technology": "Flutter",
@@ -120,7 +189,7 @@
         ]
     },
     {
-        "id": 6,
+        "id": 9,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "eco-grocery",
         "technology": "Android Native",
@@ -145,30 +214,7 @@
         ]
     },
     {
-        "id": 7,
-        "updatedAt": "2026-07-17T11:52:00Z",
-        "slug": "hcloud",
-        "technology": "Android Native",
-        "platform": "android",
-        "isOnPlayStore": true,
-        "isOnAppStore": false,
-        "image": "/projects/hcloud.webp",
-        "themeColor": "#3B82F6",
-        "url": "https://play.google.com/store/apps/details?id=com.healthwire.hcloud",
-        "iosUrl": "#",
-        "tech": [
-            "Clean Architecture",
-            "Retrofit Integration",
-            "Real-time Sync",
-            "Kotlin",
-            "MVVM",
-            "Twilio SDK",
-            "Google Analytics",
-            "Firebase Crashlytics"
-        ]
-    },
-    {
-        "id": 8,
+        "id": 10,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "healthwire",
         "technology": "Android Native",
@@ -205,7 +251,30 @@
         ]
     },
     {
-        "id": 9,
+        "id": 11,
+        "updatedAt": "2026-07-17T11:52:00Z",
+        "slug": "hcloud",
+        "technology": "Android Native",
+        "platform": "android",
+        "isOnPlayStore": true,
+        "isOnAppStore": false,
+        "image": "/projects/hcloud.webp",
+        "themeColor": "#3B82F6",
+        "url": "https://play.google.com/store/apps/details?id=com.healthwire.hcloud",
+        "iosUrl": "#",
+        "tech": [
+            "Clean Architecture",
+            "Retrofit Integration",
+            "Real-time Sync",
+            "Kotlin",
+            "MVVM",
+            "Twilio SDK",
+            "Google Analytics",
+            "Firebase Crashlytics"
+        ]
+    },
+    {
+        "id": 12,
         "updatedAt": "2026-07-17T11:52:00Z",
         "slug": "dongamers",
         "technology": "Android Native",

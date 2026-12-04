@@ -332,6 +332,45 @@
                     "Pusher kullanan gerçek zamanlı sohbet altyapısı",
                     "Satışları %10 artıran gelir modeli optimizasyonu"
                 ]
+            },
+            "metawipe": {
+                "title": "MetaWipe: Meta Veri Temizleyici",
+                "category": "Gizlilik ve Araçlar",
+                "summary": "Dosyalardan, görsellerden ve videolardan gizli meta verileri silmek için Kotlin ve MVI mimarisiyle geliştirilen çevrimdışı Android gizlilik aracı.",
+                "description": "Model-View-Intent (MVI) mimarisiyle Kotlin dilinde geliştirilen MetaWipe; fotoğraf, video ve belgelerdeki gömülü EXIF, GPS konumu, kamera bilgisi ve gizli meta verileri cihaz üzerinde tamamen temizler.",
+                "ctaText": "Google Play'de Gör",
+                "altText": "MetaWipe — Muhammad Awais tarafından geliştirilen Kotlin MVI görsel, video ve dosya meta veri temizleyici",
+                "highlights": [
+                    "Kotlin ve öngörülebilir MVI durum mimarisiyle geliştirildi",
+                    "Görseller, videolar ve dosyalardaki gizli meta verileri temizler",
+                    "Tam çevrimdışı gizlilik için %100 cihaz içi işleme"
+                ]
+            },
+            "ronaldo-cr7-wallpapers": {
+                "title": "Ronaldo CR7 Wallpapers",
+                "category": "Kişiselleştirme",
+                "summary": "Tek kod tabanlı multi-flavor mimariyle Kotlin dilinde geliştirilen 4K & HD Cristiano Ronaldo duvar kağıdı uygulaması.",
+                "description": "Ölçeklenebilir Android multi-flavor kod tabanı üzerinde Kotlin ile geliştirilen Ronaldo CR7 Wallpapers; duvar kağıdı motorunu, 4K önbellekleme ve arayüz modüllerini tek bir kod tabanından birden fazla Play Store uygulamasıyla paylaşır.",
+                "ctaText": "Google Play'de Gör",
+                "altText": "Ronaldo CR7 Wallpapers — Muhammad Awais tarafından geliştirilen Kotlin multi-flavor 4K duvar kağıdı uygulaması",
+                "highlights": [
+                    "Tek multi-flavor kod tabanı üzerinden Kotlin ile geliştirildi",
+                    "Hızlı 4K/HD duvar kağıdı tarama ve tek dokunuşla uygulama",
+                    "Birden fazla Play Store uygulamasına güç veren ortak çekirdek mimari"
+                ]
+            },
+            "abstract-art-wallpapers": {
+                "title": "Abstract Art HD 4K Wallpapers",
+                "category": "Kişiselleştirme",
+                "summary": "Ortak multi-flavor tek kod tabanı kullanılarak Kotlin ile geliştirilen HD & 4K soyut sanat duvar kağıdı uygulaması.",
+                "description": "Ronaldo CR7 Wallpapers ile aynı birleşik multi-flavor kod tabanını paylaşan eş ürün flavor'ı olarak Kotlin ile geliştirildi; bağımsız marka tasarımı, seçkin 4K koleksiyonlar ve hızlı yerel önbellek sunar.",
+                "ctaText": "Google Play'de Gör",
+                "altText": "Abstract Art HD 4K Wallpapers — Muhammad Awais tarafından geliştirilen Kotlin multi-flavor Android uygulaması",
+                "highlights": [
+                    "Tek kod tabanını paylaşan multi-flavor Kotlin mimarisi",
+                    "Anında önbelleklemeli seçkin HD ve 4K soyut sanat koleksiyonları",
+                    "Bağımsız flavor markalaması ve Play Store yayın hattı"
+                ]
             }
         }
     },
